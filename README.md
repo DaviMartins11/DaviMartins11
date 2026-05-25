@@ -23,7 +23,7 @@ Olá! Sou o Davi, estudante de **Análise e Desenvolvimento de Sistemas** com o 
 
 ### Em andamento
 
-- 📚 Aprofundando conhecimentos em JavaScript e TypeScript
+- 📚 Aprofundando conhecimentos focado em design UX e UI
 - 🎯 Construindo projetos para o portfólio
 - 🚀 Explorando desenvolvimento web
 
